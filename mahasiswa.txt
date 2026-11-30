@@ -1,0 +1,6 @@
+1001;Andi;3.50
+1002;Budi;3.75
+1003;Citra;3.90
+12345;uus jaladara;3.50
+54321;narji gaming;3.67
+9876;ganjar gumelar;3.00
